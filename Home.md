@@ -1,3 +1,3 @@
 Welcome to the dialoguekit wiki!
 
-* [Publishing guidelines](How to publish DialogueKit to PyPI) 
+* [Publishing guidelines](How_to_publish_DialogueKit_to_PyPI) 
