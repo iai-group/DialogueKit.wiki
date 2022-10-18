@@ -15,9 +15,9 @@ Our pre-commit consist of:
 
 ## Docformatter
 
-  - Docformatter will try to auto format doctoring to follow the IAI-guidelines.
+  - Docformatter will try to auto format docstrings to follow the IAI-guidelines.
   - It is not very opinionated and should not be a nuance.
-  - Most fixes are of the sort of adding . at the end of the docstring heading.
+  - Most fixes are of the sort of adding `.` at the end of the docstring heading.
 
 ## Pydocstyle
 
