@@ -7,11 +7,14 @@ Our pre-commit consist of:
 
 ## Flake 8
 
-  - TODO: Add description
+  - Flake8 will check coding style (PEP8), programming errors, and cyclomatic complexity.
+  - Flake8 essentially wraps pep8, pyflakes, and Ned Batchelder's McCabe script.
 
 ## Black
 
-  - TODO: Add description
+  - Black is an auto-formatter to ensure that we are consistent with the style guide.
+  - It will reformat entire files in place.
+  - The main incentive for using Black is to avoid having to think about many configuration options.
 
 ## Docformatter
 
