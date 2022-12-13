@@ -21,12 +21,12 @@ As of know we do not have a real integration test before publishing *DialogueKit
   * Create a testing conda environment
 
     ```shell
-    conda create --name dk_test python=3.7.12
+    conda create --name dk_test python=3.9
     conda activate dk_test
     ```
 
     ```shell
-    pip install rasa==3.0.8
+    pip install 'rasa>=3.0.8'
     pip install pytest
     pip install -i https://test.pypi.org/simple/ dialoguekit
     ```
