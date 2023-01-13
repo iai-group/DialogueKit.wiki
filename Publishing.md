@@ -1,6 +1,4 @@
-
-
-As of know we do not have a real integration test before publishing *DialogueKit*. Our current guidelines are as follows.
+As of now we do not have a real integration test before publishing *DialogueKit*. Our current guidelines are as follows.
 
   * Build
 
