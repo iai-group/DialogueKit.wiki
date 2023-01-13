@@ -1,4 +1,6 @@
-Welcome to the dialoguekit wiki!
+Welcome to the DialogueKit wiki!
+
+These pages contain additional information for developers who wish to contribute to the project.
 
 * [Continuous integration workflow](CI---CD)
 * [Pre commit](Pre-commit)
