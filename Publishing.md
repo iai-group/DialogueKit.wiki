@@ -1,4 +1,13 @@
-As of now we do not have a real integration test before publishing *DialogueKit*. Our current guidelines are as follows.
+## Automatic publishing
+
+*DialogueKit* is automatically published to TestPyPi and PyPi when a new release is created.
+The package is published only if tests pass.
+
+Please refer to the action `Deploy` for more details.
+
+## Publish package manually
+
+*DialogueKit* can be manually published using the following instructions: 
 
   * Build
 
