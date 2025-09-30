@@ -28,7 +28,7 @@ Please refer to the action `Deploy` for more details.
   * Create a testing conda environment
 
     ```shell
-    conda create --name dk_test python=3.9
+    conda create --name dk_test python=3.11
     conda activate dk_test
     ```
 
