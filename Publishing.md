@@ -33,7 +33,6 @@ Please refer to the action `Deploy` for more details.
     ```
 
     ```shell
-    pip install 'rasa>=3.0.8'
     pip install pytest
     pip install -i https://test.pypi.org/simple/ dialoguekit
     ```
